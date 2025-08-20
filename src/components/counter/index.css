@@ -1,0 +1,90 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.background {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.4s ease;
+}
+
+.card {
+  height: 400px;
+  width: 500px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.4s ease;
+  padding: 20px;
+}
+
+.heading {
+  font-size: 40px;
+  font-weight: 600;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+.counter {
+  font-size: 80px;
+  font-weight: 500;
+  font-family: sans-serif;
+  margin-bottom: 20px;
+}
+
+.btn {
+  cursor: pointer;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.row-btn {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+/* Theme-specific button classes */
+.btn-red {
+  background-color: #cc0000;
+  color: white;
+}
+.btn-red:hover {
+  background-color: #990000;
+}
+
+.btn-green {
+  background-color: #1e7e34;
+  color: white;
+}
+.btn-green:hover {
+  background-color: #145a24;
+}
+
+.btn-blue {
+  background-color: #0056b3;
+  color: white;
+}
+.btn-blue:hover {
+  background-color: #003d80;
+}
+
+.btn-dark {
+  background-color: #444;
+  color: white;
+}
+.btn-dark:hover {
+  background-color: #2a2a2a;
+}
